@@ -83,5 +83,10 @@ def main(argv):
     return 1 if errors or (strict and warnings) else 0
 
 
-if __name__ == "__main__":
+def cli():
+    """Punto de entrada del comando `disenomd-validate`."""
     sys.exit(main(sys.argv[1:]))
+
+
+if __name__ == "__main__":
+    cli()
