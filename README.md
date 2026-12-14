@@ -31,8 +31,11 @@ All 101 DESIGN.md files in the catalog are free to copy and use in your own proj
 
 Details and checkout: https://ia.cuadrantia.store
 
+## 🤝 Contributing & open-source tools
+The catalog is CC BY 4.0; the validation tooling in [`tools/`](tools/) is MIT, installable with `pip install git+https://github.com/enercoruna-gif/disenomd` (command `disenomd-validate`) and runs in CI on every PR. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## 📄 License
-See LICENSE.
+Catalog: see LICENSE (CC BY 4.0). Code in `tools/` and `tests/`: MIT.
 
 ---
 
@@ -59,5 +62,8 @@ Los 101 DESIGN.md del catálogo son gratis: cópialos y úsalos en tus proyectos
 
 Detalles y compra: https://ia.cuadrantia.store
 
+## 🤝 Contribuir y herramientas open source
+El catálogo es CC BY 4.0; las herramientas de validación de [`tools/`](tools/) son MIT, se instalan con `pip install git+https://github.com/enercoruna-gif/disenomd` (comando `disenomd-validate`) y se ejecutan en el CI de cada PR. Mira [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## 📄 Licencia
-Ver LICENSE.
+Catálogo: ver LICENSE (CC BY 4.0). Código de `tools/` y `tests/`: MIT.
